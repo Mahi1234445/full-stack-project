@@ -1,4 +1,4 @@
-# Flipr Project
+#  Project
 
 A full-stack web application with Django backend and React frontend.
 
@@ -110,3 +110,4 @@ flipr/
 ## 📚 More Info
 
 See `SETUP_GUIDE.md` and `TROUBLESHOOTING.md` for detailed instructions.
+
